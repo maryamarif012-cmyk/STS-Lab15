@@ -26,7 +26,7 @@ public class LoginTest extends BaseTest {
         loginPage.login(username, "secret_sauce");
 
         String expectedUrl =
-        "https://www.saucedemo.com/wrong.html";
+        "https://www.saucedemo.com/inventory.html";
 
         String actualUrl = driver.getCurrentUrl();
 
